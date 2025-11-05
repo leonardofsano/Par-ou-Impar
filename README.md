@@ -1,16 +1,17 @@
-Jogo do Par ou Ímpar 🟢⚪
+🎲 JOGO DO PAR OU ÍMPAR
 
-Pequeno jogo em Python onde o usuário escolhe um número e aposta se o resultado da soma com o computador será Par ou Ímpar. O jogo continua enquanto o usuário acertar.
+Um jogo em Python onde você escolhe um número e aposta se a soma com o computador será PAR ou ÍMPAR. O jogo continua enquanto você acertar!
 
-Competências:
+💻 COMPETÊNCIAS
 
 Condicionais (if/else)
 
 Loops (while)
 
-Uso do módulo random
+Números aleatórios (random)
 
-Manipulação de strings e entradas do usuário
+Manipulação de entradas e strings
 
-Objetivo do projeto:
-Praticar lógica de programação, controle de fluxo e interação básica com o usuário.
+🎯 OBJETIVO
+
+Praticar lógica de programação, controle de fluxo e interação com o usuário de forma divertida.
